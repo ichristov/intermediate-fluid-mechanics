@@ -43,15 +43,21 @@ keywords:
   - microfluidics
   - Stokes' first problem
   - Stokes' second problem
+  - Laplace transform
   - Womersley flow
   - pulsatile flow
   - Lamb–Oseen vortex
+  - Burgers vortex
+  - vortex stretching
+  - vorticity meter
   - asymptotic suction profile
   - ideal flow
   - potential flow
   - complex potential
   - boundary layers
   - Blasius boundary layer
+  - Hiemenz flow
+  - stagnation point flow
   - Stokes flow
   - creeping flow
   - biharmonic equation
